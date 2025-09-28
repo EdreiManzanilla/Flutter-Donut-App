@@ -1,0 +1,100 @@
+// data/donuts.dart
+import 'package:flutter/material.dart';
+import '../models/donut.dart';
+
+// Paleta de colores para las donas
+final List<Color> donutColors = [
+  Colors.pink[100]!,
+  Colors.brown[200]!,
+  Colors.red[100]!,
+  Colors.amber[100]!,
+  Colors.purple[100]!,
+  Colors.green[100]!,
+  Colors.blue[100]!,
+  Colors.brown[100]!,
+  Colors.orange[100]!,
+];
+
+final List<Donut> donuts = [
+  Donut(
+    id: 'd1',
+    name: 'Classic Glazed',
+    description: 'Light and fluffy classic glazed donut.',
+    price: 35,
+    image: 'assets/images/donut1.png',
+    category: 'Classic',
+    color: donutColors[0],
+  ),
+  Donut(
+    id: 'd2',
+    name: 'Chocolate Donut',
+    description: 'Rich chocolate with sprinkles.',
+    price: 38,
+    image: 'assets/images/donut2.png',
+    category: 'Classic',
+    color: donutColors[1],
+  ),
+  Donut(
+    id: 'd3',
+    name: 'Strawberry Filled',
+    description: 'Filled with fresh strawberry jam.',
+    price: 45,
+    image: 'assets/images/donut3.png',
+    category: 'Filled',
+    color: donutColors[2],
+  ),
+  Donut(
+    id: 'd4',
+    name: 'Sprinkled donut',
+    description: 'A donut covered in sprinkles for a sweet flavor.',
+    price: 38,
+    image: 'assets/images/donut4.png',
+    category: 'Special',
+    color: donutColors[3],
+  ),
+  Donut(
+    id: 'd5',
+    name: 'Sugar Donut',
+    description: 'A donut covered in sugar for a sweet taste.',
+    price: 30,
+    image: 'assets/images/donut5.png',
+    category: 'Classic',
+    color: donutColors[4],
+  ), 
+  Donut(
+    id: 'd6',
+    name: 'Vanilla Frosted',
+    description: 'A good taste of vanilla frosting.',
+    price: 40,
+    image: 'assets/images/donut6.png',
+    category: 'Classic',
+    color: donutColors[5],
+  ), 
+  Donut(
+    id: 'd7',
+    name: 'Strawberry Frosted',
+    description: 'Try the amazing flavor a the strawberry frosting.',
+    price: 40,
+    image: 'assets/images/donut7.png',
+    category: 'Classic',
+    color: donutColors[6],
+  ), 
+  Donut(
+    id: 'd8',
+    name: 'Chocolate Filled',
+    description: 'Filled with delicious chocolate.',
+    price: 45,
+    image: 'assets/images/donut8.png',
+    category: 'Filled',
+    color: donutColors[7],
+  ), 
+  Donut(
+    id: 'd9',
+    name: 'Coconut Cover',
+    description: 'Covered in striped coconut.',
+    price: 50,
+    image: 'assets/images/donut9.png',
+    category: 'Special',
+    color: donutColors[8],
+  ), 
+];
